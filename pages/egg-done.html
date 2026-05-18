@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <span>Your egg is ready !!!</span>
+
+    <span id="here">You chose to cook...</span>
+
+
+
+    <button onclick="backToIndex()">Back</button>
+
+
+
+
+
+</body>
+
+<script src="../services/navigation.js"></script>
+<script>
+
+const storedType = sessionStorage.getItem("type");
+
+ document.getElementById("here").innerHTML = "You chose to cook " + storedType + " egg !";
+
+
+ 
+
+
+//utiliser les paramètres de URL pour récup l'info
+// window.onload = function () {
+
+// var url = document.location.href,
+// params = url.split('?')[1].split('&'),
+// data = {}, tmp;
+
+// for(var i = 0, l = params.length; i < l; i++){
+//     tmp = params[i].split("=");
+//     data[tmp[0]] = tmp[1];
+// }
+//     document.getElementById("here").innerHTML = "You chose to cook " + data.type + " egg !";
+//     console.log(data.type);
+// }
+
+
+</script>
+</html>

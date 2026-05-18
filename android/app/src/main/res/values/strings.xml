@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">egg-timer</string>
+    <string name="title_activity_main">egg-timer</string>
+    <string name="package_name">com.alex.eggtimer</string>
+    <string name="custom_url_scheme">com.alex.eggtimer</string>
+</resources>
